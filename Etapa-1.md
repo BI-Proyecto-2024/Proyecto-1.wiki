@@ -24,19 +24,19 @@ Bienvenid@ a la Wiki del Equipo 30 para la realización de la etapa 1 del proyec
 * Verificación de los entregables para asegurar el cumplimiento de los estándares de calidad.
 * Responsable de encontrar "el mejor modelo" dentro de las restricciones establecidas.
 
-## Algoritmos utilizados
+### Algoritmos utilizados
 
 * Algoritmo SVM - Juan Diego Sarmiento Sánchez
 * Algoritmo Random Forest - Germán Alberto Rojas Cetina
 * Algoritmo <> - <>
 
-## Tiempos y retos
+### Tiempos y retos
 * El proyecto se desarrolló durante 4 semanas, con aproximadamente 6 horas de trabajo por semana para cada miembro del equipo. 
 * Uno de los retos clave fue el manejo de grandes volúmenes de datos y la selección de las técnicas de procesamiento de texto más adecuadas. 
 * Se enfrentaron desafíos en la optimización de modelos de clasificación para garantizar la precisión y la generalización. 
 * La comunicación efectiva y la coordinación de tareas fueron esenciales para mantener el proyecto en marcha. 
 
-## Reparto de puntos
+### Reparto de puntos
 
 A partir de los roles seleccionados y de las obligaciones de todos los miembros del equipo vemos la siguiente repartición de puntos:  
 
@@ -46,12 +46,12 @@ A partir de los roles seleccionados y de las obligaciones de todos los miembros 
 
 * María Paula Almeciga Moreno: 25 puntos 
 
-## Puntos a mejorar
+### Puntos a mejorar
 Dentro del proyecto se tuvo una división clara de los trabajos realizados por cada persona, y de los roles que cada uno debía tener. Esto facilitó la realización del proyecto y sus respectivas tareas. Una parte la cual hizo falta dentro del proyecto fue la realización de una mayor cantidad de reuniones, gracias que el contacto que se realizaba dentro del grupo se hacía de forma asíncrona.
 
 Si bien no hubo falta de comunicación gracias que el canal asíncrono fue bastante activo, se pudo tener reuniones más seguido para coordinar las tareas, dar actualizaciones y entender el problema de una mejor forma. 
 
-## Reuniones de grupo
+### Reuniones de grupo
 
 * Se llevó a cabo una reunión de lanzamiento y planeación del inicio del proyecto para definir los roles y estrategias de trabajo.
 * Se programó una reunión de finalización en la última fase de la etapa 1 del proyecto para consolidar el trabajo y analizar oportunidades de mejora.
