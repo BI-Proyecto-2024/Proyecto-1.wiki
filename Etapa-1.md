@@ -42,7 +42,7 @@ Organizaciones Internacionales | Asociado | Entendimiento de la situación y pod
 
 * Algoritmo SVM - Juan Diego Sarmiento Sánchez
 * Algoritmo Random Forest - Germán Alberto Rojas Cetina
-* Algoritmo <> - <>
+* Algoritmo KNN - María Paula Almeciga Moreno 
 
 ### Tiempos y retos
 * El proyecto se desarrolló durante 4 semanas, con aproximadamente 6 horas de trabajo por semana para cada miembro del equipo. 
