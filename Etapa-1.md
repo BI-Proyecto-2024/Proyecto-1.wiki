@@ -2,6 +2,23 @@
 
 Bienvenid@ a la Wiki del Equipo 30 para la realización de la etapa 1 del proyecto de la materia Inteligencia de Negocios. A continuación se encontrarán los diferentes entregables:
 
+## Mapa de actores relacionados con el producto de datos creado
+| Rol dentro de la empresa | Tipo de actor | Beneficio | Riesgo|
+|---------------|------------------------------|-------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| Asistentes de seguridad local | Trabajador | Mejora en la implementación de políticas y estrategias | Presentar datos erróneos conllevaría a que este no pueda cumplir con su trabajo al no enfocarse bien.|
+|Personal general de la UNFPA | Trabajador | Aportar a los ODS y aumentar la visibilidad del proyecto | Sobrecarga de trabajo a causa de la mala estimación y obstrucción de este mismo. Reduciendo la capacidad de implementar políticas
+Representantes del UNFPA | Trabajador | Alcance de objetivos globales y mejoras sostenibles | En caso de no funcionar. Presentarán retraso en los objetivos globales pérdida de credibilidad.|
+Ministerio de Educación | Usuario-Asociado | Mejora en el acceso equitativo a la educación | En caso de que el modelo no funcione se pueden presentar inversiones erróneas y gastar presupuesto adicional
+Organizaciones locales de género | Usuario -Asociado | Incremento en la igualdad de género y derechos | Resistencia cultural a causa dentro de las aplicaciones de políticas basadas en
+Ministerio de Salud | Usuario -Asociado | Incremento en la saluda y cuidado de los ciudadanos | Enfoque erróneo dentro del presupuesto y afectación al sistema actual.
+Medios de Comunicación | Divulgador | Creación de conciencia y prevención de los problemas | Generación de desinformación y pérdida de credibilidad y mala publicidad.
+Comunidades locales | Beneficiado | Desarrollo sostenible y mejoría en la calidad de vida | Resistencia al cambio por factores culturales o económicos ayuda adecuada.
+Organizaciones Internacionales | Asociado | Entendimiento de la situación y poder brindar ayuda en caso de ser necesario | Acciones inadecuadas respecto a las problemáticas gracias a brindar un panorama no necesariamente completo.
+
+<!--EndFragment-->
+</body>
+</html>
+
 ## Trabajo en equipo
 **Líder del proyecto - Juan Diego Sarmiento Sánchez:** 
 * Definición de fechas y planificación general del proyecto.
