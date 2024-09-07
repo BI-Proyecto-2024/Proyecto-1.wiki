@@ -15,9 +15,6 @@ Medios de Comunicación | Divulgador | Creación de conciencia y prevención de 
 Comunidades locales | Beneficiado | Desarrollo sostenible y mejoría en la calidad de vida | Resistencia al cambio por factores culturales o económicos ayuda adecuada.
 Organizaciones Internacionales | Asociado | Entendimiento de la situación y poder brindar ayuda en caso de ser necesario | Acciones inadecuadas respecto a las problemáticas gracias a brindar un panorama no necesariamente completo.
 
-<!--EndFragment-->
-</body>
-</html>
 
 ## Trabajo en equipo
 **Líder del proyecto - Juan Diego Sarmiento Sánchez:** 
