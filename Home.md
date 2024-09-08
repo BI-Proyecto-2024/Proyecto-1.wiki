@@ -69,3 +69,6 @@ Si bien no hubo falta de comunicación gracias que el canal asíncrono fue basta
 
 * Se llevó a cabo una reunión de lanzamiento y planeación del inicio del proyecto para definir los roles y estrategias de trabajo.
 * Se programó una reunión de finalización en la última fase de la etapa 1 del proyecto para consolidar el trabajo y analizar oportunidades de mejora.
+
+### Reporte
+[Proyecto 1_BI_Grupo_30.pdf](https://github.com/user-attachments/files/16920181/Proyecto.1_BI_Grupo_30.pdf)
